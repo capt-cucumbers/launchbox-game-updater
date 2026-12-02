@@ -1,0 +1,4 @@
+[global]
+launchbox_root_dir = "C:\\LaunchBox"
+launchbox_platform_names = { "windows" = "Windows" }
+launchbox_source_names = { "amazon" = "Amazon Games", "depot" = "Depot", "epic" = "Epic Games", "exoappleiigs" = "eXoAppleIIGS", "exodos" = "eXoDOS", "exodreamm" = "eXoDREAMM", "exoscummvm" = "eXoScummVM", "exowin3x" = "eXoWin3x", "exowin9x" = "eXoWin9x", "gog" = "GOG.com", "local" = "Local", "steam" = "Steam", "xbox" = "Xbox" }

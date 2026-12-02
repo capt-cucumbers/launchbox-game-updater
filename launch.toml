@@ -1,0 +1,12 @@
+[project]
+name = "LaunchBox Game Updater"
+package = "launchbox_game_updater"
+venv = ".venv"
+default = "cli"
+elevate = false
+
+[commands]
+cli = { cmd = ["python", "-m", "launchbox_game_updater.cli"], description = "Command-line interface" }
+tui = { cmd = ["python", "-m", "launchbox_game_updater.tui"], description = "Interactive Textual TUI" }
+manifest = { cmd = ["python", "-m", "launchbox_game_updater.cli", "manifest"], description = "Update games and media for all manifests" }
+direct = { cmd = ["python", "-m", "launchbox_game_updater.cli", "direct"], description = "Update a single game from JSON on stdin" }

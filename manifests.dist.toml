@@ -1,0 +1,4 @@
+# Sample entry pointing to the bundled v3 schema example (manifest.dist.json; not a live config).
+[windows.local]
+manifest_name = "Windows - Local"
+manifest_path = "manifest.dist.json"
